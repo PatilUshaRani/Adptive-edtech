@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydynamic
+streamlit
+transformers
+requests
+torch

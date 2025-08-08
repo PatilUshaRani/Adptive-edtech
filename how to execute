@@ -1,0 +1,11 @@
+🎬 Step-by-step Guide to using the streamlit App 
+✅First, make sure:
+you've run:
+uvicorn main:app --reload (in backend/)
+streamlit run app.py(in frontend/)
+Both are running properly
+
+
+INPUT: 
+User ID (text input box)
+ExAMPLE: LEARNER123
